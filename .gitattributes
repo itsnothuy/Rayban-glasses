@@ -1,0 +1,50 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Source code
+*.cpp text
+*.h text
+*.hpp text
+*.c text
+*.js text
+*.jsx text
+*.ts text
+*.tsx text
+*.json text
+*.md text
+*.txt text
+*.sh text eol=lf
+
+# Documentation
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.svg text
+
+# Build files
+*.gradle text
+*.xml text
+*.plist text
+*.pbxproj text
+Podfile text
+CMakeLists.txt text
+
+# Archives
+*.zip binary
+*.tar binary
+*.gz binary
+*.aar binary
+*.jar binary
+
+# iOS
+*.xcodeproj binary
+*.xcworkspace binary
+*.storyboard text
+*.xib text
+
+# Android
+*.apk binary
+*.aab binary
+*.so binary

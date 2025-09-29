@@ -1,0 +1,13 @@
+{
+  "allowedTools": [
+    "Edit",
+    "Bash(npm:*, yarn:*, pnpm:*)",
+    "Bash(git:*)",
+    "Bash(cmake:*, make:*)",
+    "Bash(pod:*)",
+    "Bash(bundle:*)",
+    "Bash(xcodebuild:*, gradle:*)"
+  ],
+  "alwaysExplainPlans": true,
+  "enableThinkingWords": true
+}

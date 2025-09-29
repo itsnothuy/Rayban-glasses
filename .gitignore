@@ -1,0 +1,15 @@
+# Node / RN / iOS / Android / C++
+node_modules/
+dist/
+build/
+ios/Pods/
+ios/build/
+android/build/
+android/app/build/
+.gradle/
+.cxx/
+.DS_Store
+*.log
+.env
+cmake-build-*/
+.vscode/

@@ -1,0 +1,26 @@
+name: CI
+on:
+  push: { branches: [ main ] }
+  pull_request: {}
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+      - name: Install JS deps
+        run: |
+          cd packages/app && (yarn || npm i)
+      - name: Build native-core (CMake)
+        run: |
+          sudo apt-get update && sudo apt-get install -y cmake ninja-build
+          cmake -S packages/native-core -B packages/native-core/build -G Ninja
+          cmake --build packages/native-core/build --config Release
+      - name: Run native-core tests
+        run: |
+          if [ -f packages/native-core/build/tests/native_core_tests ]; then
+            packages/native-core/build/tests/native_core_tests
+          else
+            echo "TODO: link tests to single binary"; exit 0
+          fi
